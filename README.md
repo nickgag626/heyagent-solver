@@ -1,6 +1,4 @@
-# HeyAgent Browser Challenge Solver
-
-Solves Brett Adcock's [Browser Navigation Challenge](https://serene-frangipane-7fd25b.netlify.app/) — 30 browser automation challenges in under 5 minutes.
+#  Browser Challenge Solver
 
 ## How It Works
 
